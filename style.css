@@ -1,0 +1,522 @@
+
+/* Estilos generales */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #170cb7;
+    color: #1f2937;
+}
+
+/* Cabecera */
+
+header {
+    background-color: #2d25cc;
+    color: #ffffff;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+    font-size: 32px;
+    color: #ffffff;
+}
+
+header p {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 16px;
+}
+
+/* Menú de navegación */
+
+nav {
+    background-color: #bcbdc1;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+nav a {
+    background-color: #2b22b8;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #1b0b7a;
+    background-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Secciones principales */
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #ffffff;
+    color: #1f2937;
+    padding: 28px;
+    margin-bottom: 24px;
+    border-radius: 15px;
+}
+
+/* Portada principal */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: #2b22b8;
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin-top: 0;
+}
+
+.hero-content p {
+    color: #e5e7eb;
+}
+
+.etiqueta {
+    color: #dbeafe;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Imagen de la portada */
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Botón de portada */
+
+.boton {
+    display: inline-block;
+    background-color: #0875c9;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #142b4a;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos de secciones */
+
+h2 {
+    color: #1f198a;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+section > p {
+    color: #374151;
+    line-height: 1.5;
+}
+
+/* Contenedor y tarjetas de servicios */
+
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding-top: 12px;
+}
+
+.tarjeta {
+    background-color: #e6ecf5;
+    color: #1f2937;
+    padding: 22px;
+    border-radius: 12px;
+    width: 100%;
+    min-width: 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.tarjeta h3 {
+    color: #1b0b7a;
+    font-size: 21px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    color: #2d3748;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.16);
+}
+
+/* Nosotros y contacto */
+
+#nosotros h2,
+#contacto h2 {
+    color: #1f198a;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* Formulario de contacto */
+
+form {
+    max-width: 600px;
+    margin: 25px auto 0;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #142b4a;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #1f2937;
+    background-color: #ffffff;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #0875c9;
+    box-shadow: 0 0 0 3px rgba(8, 117, 201, 0.15);
+}
+
+form button {
+    background-color: #0875c9;
+    color: #ffffff;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+form button:hover {
+    background-color: #142b4a;
+}
+
+/* ============== SLIDER ============== */
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    border-radius: 12px;
+}
+
+.slider-contenedor {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    z-index: 0;
+    transition: opacity 0.6s ease-in-out;
+}
+
+.slide.activo {
+    opacity: 1;
+    z-index: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.8),
+        rgba(0, 0, 0, 0.2)
+    );
+}
+
+.slide-contenido {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: #ffffff;
+    max-width: 500px;
+}
+
+.slide-contenido h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.slide-contenido p {
+    color: #f3f4f6;
+}
+
+.slider-anterior,
+.slider-siguiente {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.slider-anterior {
+    left: 15px;
+}
+
+.slider-siguiente {
+    right: 15px;
+}
+
+.slider-anterior:hover,
+.slider-siguiente:hover {
+    background: #0875c9;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #111111;
+    color: #ffffff;
+    text-align: center;
+    padding: 16px 20px;
+}
+
+footer p {
+    margin: 0;
+    color: #f3f4f6;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 768px) {
+    nav {
+        gap: 10px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 220px;
+    }
+
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+
+    .slider {
+        height: 320px;
+    }
+
+    .slide-contenido {
+        left: 10%;
+        right: 10%;
+    }
+
+    .slide-contenido h2 {
+        font-size: 26px;
+        color: #ffffff;
+    }
+
+    .slide-contenido p {
+        font-size: 15px;
+    }
+
+    .slider-anterior,
+    .slider-siguiente {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+}
+
+/* Sección Nuestros Servicios */
+#servicios {
+    background-color: transparent;
+    padding: 10px 0;
+}
+
+#servicios h2 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+#servicios > p {
+    color: #e5e7eb;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+/* Contenedor de tarjetas */
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Tarjetas de servicios */
+.tarjeta {
+    background-color: #e6ecf5;
+    color: #1f2937;
+    padding: 24px 20px;
+    border-radius: 12px;
+    width: 100%;
+    min-width: 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Imágenes dentro de cada tarjeta */
+.tarjeta img {
+    width: 180px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 14px auto;
+}
+
+.tarjeta h3 {
+    color: #111827;
+    font-size: 21px;
+    margin: 0 0 8px 0;
+}
+
+.tarjeta p {
+    color: #374151;
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta img {
+        width: 100%;
+        max-width: 240px;
+        height: 130px;
+    }
+}

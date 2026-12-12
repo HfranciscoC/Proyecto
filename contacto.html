@@ -1,0 +1,107 @@
+  
+  
+  
+  
+  
+  
+  
+  <!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title> Castillo Technologies </title>
+    
+  
+ </head>
+ 
+     <header>
+        <h1>Castillo Technologies</h1>
+        <p>Soluciones tecnologicas para tu empresa.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>  
+  
+        <section id="contacto">
+            <h2>Contactanos</h2>
+            <p>¿Tienes alguna pregunta o necesitas más información? ¡No dudes en contactarnos!</p>
+
+
+            <form id="formulario-contacto"> 
+
+                <!-- Nombre -->
+
+                <div class="campo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Ingresa tu nombre completo"
+                    required
+                    >
+                </div>
+
+                <!-- Email -->
+                 <div class="campo">
+                    <label for="email">Correo Electrónico:</label>
+                    <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ingresa tu correo electrónico"
+                    required
+                    >
+                </div>
+
+                <!-- Telefono -->
+                 <div class="campo">
+                    <label for="telefono">Teléfono:</label>
+                    <input
+                    type="tel"
+                    id="telefono"
+                    name="telefono"
+                    placeholder="Ingresa tu número de teléfono"
+                    required
+                    >
+                 </div>
+
+                 <!-- Servicio -->
+                  <div class="campo">
+                    <label for="servicio">Servicio de Interés:</label>
+                    <select id="servicio" name="servicio" required>
+                        <option value="">Selecciona un servicio</option>
+                        <option value="redes">Redes informáticas</option>
+                        <option value="seguridad">Seguridad Electrónica</option>
+                        <option value="domotica">Domótica</option>
+                        <option value="soporte">Soporte técnico</option>
+                    </select>
+                  </div>
+
+                    <!-- Mensaje -->
+                     <div class="campo">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        placeholder="Escribe tu consulta o mensaje aquí"
+                        required
+                        ></textarea>
+                     </div>
+
+                     <!-- Botón de envío -->
+                     <button type="submit">Enviar</button>
+
+            </form>
+            <p id="respuesta"></p>
+            
+
+            </section>
